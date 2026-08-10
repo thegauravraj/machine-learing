@@ -1,0 +1,30 @@
+
+import pandas as pd
+
+series = pd.Series(range(1, 11))
+
+dataframe = pd.DataFrame(series, columns=["Numbers"])
+
+print("Series:")
+print(series)
+
+print("\nDataFrame:")
+print(dataframe)
+
+print("\nShape of DataFrame:")
+print(dataframe.shape)
+
+print("\nData type of DataFrame:")
+print(dataframe.dtypes)
+
+print("\nSum of elements:")
+print(dataframe["Numbers"].sum())
+
+print("\nMean of elements:")
+print(dataframe["Numbers"].mean())
+
+print("\nMaximum value:")
+print(dataframe["Numbers"].max())
+
+print("\nMinimum value:")
+print(dataframe["Numbers"].min())
